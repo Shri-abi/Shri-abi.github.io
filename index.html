@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shri Abijith Mohanraj | Security Engineer</title>
+<meta name="description" content="Shri Abijith Mohanraj is a security engineer with an M.S. in Cybersecurity from The University of Texas at Dallas, working on detection, threat analysis, and AI security research.">
+<meta name="author" content="Shri Abijith Mohanraj">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://shri-abi.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Shri Abijith Mohanraj | Security Engineer">
+<meta property="og:description" content="Shri Abijith Mohanraj is a security engineer with an M.S. in Cybersecurity from The University of Texas at Dallas, working on detection, threat analysis, and AI security research.">
+<meta property="og:url" content="https://shri-abi.github.io/">
+<meta property="og:image" content="https://shri-abi.github.io/assets/img/portrait.jpg">
+<meta property="profile:first_name" content="Shri Abijith">
+<meta property="profile:last_name" content="Mohanraj">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shri Abijith Mohanraj",
+  "alternateName": "Shri Abijith",
+  "url": "https://shri-abi.github.io/",
+  "image": "https://shri-abi.github.io/assets/img/portrait.jpg",
+  "jobTitle": "Security Engineer",
+  "email": "mailto:shriabijith.mohanraj@utdallas.edu",
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "The University of Texas at Dallas" },
+    { "@type": "CollegeOrUniversity", "name": "R.M.K. Engineering College" }
+  ],
+  "knowsAbout": ["Cybersecurity", "AI security", "Detection engineering", "Threat analysis", "Malware analysis", "SIEM"],
+  "sameAs": [
+    "https://github.com/Shri-abi",
+    "https://www.linkedin.com/in/shriabijithmohanraj",
+    "https://scholar.google.com/citations?user=JabqAHAAAAAJ"
+  ]
+}
+</script>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<canvas id="overlay" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#home">Shri Abijith</a>
+  <nav aria-label="Main">
+    <a href="#home">Home</a><a href="#experience">Experience</a><a href="#timeline">Timeline</a><a href="#portfolio">Portfolio</a><a href="#publications">Research</a><a href="#skills">Skills</a><a href="#ping">Ping Me</a>
+  </nav>
+</header>
+
+<main id="chapters">
+  <section id="home" class="chapter hero">
+    <div class="hero-copy">
+      <div class="hero-head">
+        <figure class="portrait"><img src="assets/img/portrait.jpg" width="640" height="800" alt="Shri Abijith Mohanraj wearing a University of Texas at Dallas graduation stole"></figure>
+        <div>
+          <p class="mono">Security Engineer / Detection, Threat Analysis, AI Security</p>
+          <h1>Shri Abijith Mohanraj</h1>
+        </div>
+      </div>
+      <div class="lens-tabs" role="group" aria-label="Areas of expertise"></div>
+      <div class="lens-body">
+        <strong class="lens-stat"></strong><span class="lens-unit"></span>
+        <p class="lens-text"></p>
+      </div>
+      <a class="btn solid resume-btn" href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div>
+    <p class="mono hint">Scroll to explore</p>
+  </section>
+
+  <section id="experience" class="chapter">
+    <div class="col">
+      <p class="mono">Experience</p>
+      <h2>Professional Experience</h2>
+      <div id="xp" class="stack"></div>
+      <h3 class="mono label">Areas of Focus</h3>
+      <ul class="chips" id="areas"></ul>
+    </div>
+  </section>
+
+  <section id="timeline" class="chapter">
+    <div class="tl-head"><p class="mono">Timeline</p><h2>Career Timeline</h2></div>
+    <ol id="tl"></ol>
+  </section>
+
+  <section id="portfolio" class="chapter">
+    <div class="col narrow">
+      <p class="mono">Portfolio</p>
+      <h2>Inside the Lab</h2>
+      <div id="pf" class="stack"></div>
+    </div>
+  </section>
+
+  <section id="publications" class="chapter">
+    <div class="pub-grid">
+      <div>
+        <p class="mono">Research and Publications</p>
+        <h2>Ongoing Research</h2>
+        <div id="pub" class="stack"></div>
+      </div>
+      <aside class="focus">
+        <p class="mono">Research overview</p>
+        <h3>Can a robot&rsquo;s own sensors be turned against its safety rules?</h3>
+        <p>This research looks at what happens when a robot&rsquo;s GPS and IMU readings are spoofed or perturbed, and whether those false inputs can get an AI-controlled robot past its safety policies. All experiments run in simulation.</p>
+        <ol class="flow" aria-label="Attack path studied">
+          <li><strong>Sensor input</strong><span>GPS, IMU</span></li>
+          <li><strong>Manipulation</strong><span>Spoofing, perturbation</span></li>
+          <li><strong>AI policy</strong><span>Robot decision</span></li>
+          <li><strong>Safety bypass</strong><span>Measured in simulation</span></li>
+        </ol>
+        <div class="focus-actions">
+          <button id="paper-open" class="btn solid" type="button" data-explore="1">Explore the research</button>
+          <a class="btn" href="https://scholar.google.com/citations?user=JabqAHAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="skills" class="chapter">
+    <div class="col">
+      <p class="mono">Capabilities</p>
+      <h2>Skills and Tools</h2>
+      <div id="sk" class="stack"></div>
+    </div>
+  </section>
+
+  <section id="ping" class="chapter contact">
+    <div class="contact-head"><p class="mono">Ping Me</p><h2>Get in Touch</h2></div>
+    <div class="contact-foot">
+      <div id="tabs" class="tabs" role="group" aria-label="Contact options"></div>
+      <p id="contact-line" class="glass line"></p>
+      <p class="glass small">Copyright 2026 Shri Abijith Mohanraj. Site code under the MIT licence. <a href="CREDITS.html">Image credits</a></p>
+    </div>
+  </section>
+</main>
+
+<div id="cursor" aria-hidden="true"><span>Explore</span></div>
+
+<div id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" hidden>
+  <div class="panel-card">
+    <p class="mono" id="panel-kind"></p>
+    <h2 id="panel-title"></h2>
+    <p class="meta" id="panel-meta"></p>
+    <p class="summary" id="panel-summary"></p>
+    <div id="panel-used" class="used" hidden></div>
+    <a class="btn solid" id="panel-link" hidden>View on GitHub</a>
+  </div>
+  <button id="panel-close" class="btn" type="button">Close</button>
+</div>
+
+<script type="module" src="app.js"></script>
+<noscript><p style="position:relative;z-index:3;max-width:640px;margin:0 auto;padding:24px 16px;color:#f1f5f7">Shri Abijith Mohanraj is a security engineer with an M.S. in Cybersecurity, Technology and Policy from The University of Texas at Dallas, working on detection engineering, threat analysis, and research on sensor-based jailbreak attacks against AI-controlled robots. <a href="assets/resume.pdf" style="color:#e9d7ae">Resume</a></p></noscript>
+</body>
+</html>
