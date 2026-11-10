@@ -20,10 +20,10 @@ const PROJECTS = [
 const AREAS = ['Detection engineering', 'Threat analysis', 'Malware analysis', 'AI security', 'Anomaly detection', 'Alert triage', 'Cloud security'];
 const TIMELINE = [
   { d: 'Jan. 2026 to Oct. 2026', h: 'Graduate Research Assistant, AI Security', m: 'UT Dallas', x: .47, y: .14, open: ['x', 0] },
-  { d: 'Aug. 2024 to May 2026', h: 'M.S., Cybersecurity, Technology & Policy', m: 'UT Dallas, GPA 3.50', x: .71, y: .25 },
-  { d: 'Nov. 2020 to May 2024', h: 'B.E., Electronics & Communication Engineering', m: 'R.M.K. Engineering College, GPA 3.40', x: .42, y: .42 },
-  { d: 'Jun. to Jul. 2023', h: 'IoT Security Intern', m: 'Techvolt Software', x: .69, y: .57, open: ['x', 1] },
-  { d: 'Jun. to Jul. 2022', h: 'ML Security Intern', m: 'Barola Technologies', x: .40, y: .73, open: ['x', 2] }
+  { d: 'Aug. 2024 to May 2026', h: 'M.S., Cybersecurity, Technology & Policy', m: 'UT Dallas, GPA 3.50', x: .71, y: .29 },
+  { d: 'Jun. to Jul. 2023', h: 'IoT Security Intern', m: 'Techvolt Software', x: .42, y: .44, open: ['x', 1] },
+  { d: 'Jun. to Jul. 2022', h: 'ML Security Intern', m: 'Barola Technologies', x: .69, y: .59, open: ['x', 2] },
+  { d: 'Nov. 2020 to May 2024', h: 'B.E., Electronics & Communication Engineering', m: 'R.M.K. Engineering College, GPA 3.40', x: .40, y: .74 }
 ];
 const RESEARCH = [
   ['Sensor-Based Jailbreak Attacks Against Safety Policies in Physical AI Systems', 'VehicleSec 2026 demo paper. Ongoing. Primary author.'],
